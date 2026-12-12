@@ -139,7 +139,13 @@ Un error o dificultad real, cómo lo investigué y qué haría para colaborar me
 
 Un error o dificultad real, cómo lo investigué y qué haría para colaborar mejor. Si no hubo errores adicionales, una duda y cómo la resolví:
 
+• **Error o dificultad real / duda:** Tuve varios bloqueos: primero, al hacer mi primer `push` GitHub me lo rechazó con el error `GH007` por tener configurado mi correo personal en lugar del `noreply`; luego al principio me costó entender por qué Git rechazaba subidas si habíamos editado archivos distintos o cómo interpretar las marcas de conflicto (`<<<<<<< HEAD`); y al montar el Markdown de entrega me llevó tiempo filtrar tantas capturas de terminal y cuadrar sus rutas relativas para que se vieran bien en GitHub.
 
+  ![Error GH007](evidencias/Muestra-error-GH007.png)
+
+• **Cómo lo investigué y resolví:** Para entender los conflictos me fijé en que `HEAD` apunta siempre a la rama en la que estoy situada y usé `git log --oneline --graph --decorate --all` para ver el historial completo. Para el Markdown organicé todas las imágenes seleccionadas en `evidencias/` con nombres claros y comprobé la vista previa antes de subir la PR.
+
+• **Qué haría para colaborar mejor:** Comprobar toda la configuración inicial de identidad y permisos antes de empezar a programar en equipo y dejar descripciones bien detalladas en cada Pull Request para que la otra persona sepa exactamente qué probar. Avisarnos siempre antes de integrar cambios a main y acostumbrarnos a revisar con `git status` y `git branch` en qué rama estamos situados antes de empezar a editar o hacer commit.
 ## Comprobación de la pareja
 
 - [X] Hemos comprobado que todos los enlaces y las imágenes funcionan en GitHub.
